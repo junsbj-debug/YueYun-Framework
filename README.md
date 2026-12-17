@@ -6,6 +6,22 @@ Open framework for household-centered long-term AI continuity infrastructure.
 
 ---
 
+
+## YueYun Whitepaper V3.0
+
+**Beyond Intelligence: Towards a Human-Centric Digital Civilization**
+
+Xiaojun Chen / 陈小军 · AI Systems Visionary & Conceptual Architect
+
+- Read the [English whitepaper](docs/whitepaper/v3.0/YUEYUN-WHITEPAPER-V3.0-EN.pdf) or [中文版](docs/whitepaper/v3.0/YUEYUN-WHITEPAPER-V3.0-ZH.pdf).
+- Explore the XMind workbooks ([EN](docs/whitepaper/v3.0/YUEYUN-FRAMEWORK-V3.0-MASTER-EN.xmind) · [中文](docs/whitepaper/v3.0/YUEYUN-FRAMEWORK-V3.0-MASTER-ZH.xmind)) or the PDF overviews ([EN](docs/whitepaper/v3.0/YUEYUN-FRAMEWORK-V3.0-OVERVIEW-EN.pdf) · [中文](docs/whitepaper/v3.0/YUEYUN-FRAMEWORK-V3.0-OVERVIEW-ZH.pdf)).
+- [V3.0 release](https://github.com/junsbj-debug/YueYun-Framework/releases/tag/v3.0.0) · [SHA-256 checksums](docs/whitepaper/v3.0/SHA256SUMS-PUBLIC-ASSETS.txt).
+- Earlier editions: [V1.0](docs/whitepaper/YueYun-Framework-White-Paper-V1.0-EN-FINAL.pdf) · [V1.1 supplement](https://doi.org/10.5281/zenodo.20238533) · [V2.0](https://doi.org/10.5281/zenodo.20060670).
+
+The V3.0 whitepaper and maps are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original material the author is entitled to license. Third-party research, cited material, and existing software retain their own terms.
+
+---
+
 # Preceding Statement & Engineering Disclaimer
 
 # 前置声明与工程说明
